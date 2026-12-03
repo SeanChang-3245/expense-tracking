@@ -5,7 +5,7 @@ export type Position = { lat: number; lng: number; accuracy: number };
 /** Readings vaguer than this (meters) are neither saved nor used for matching. */
 export const MAX_ACCURACY_M = 150;
 /** How close a past expense must be for its note to be suggested. */
-export const NEARBY_RADIUS_M = 10;
+export const NEARBY_RADIUS_M = 50;
 /** Records this close to each other count as the same place (absorbs GPS jitter). */
 export const SAME_PLACE_M = 30;
 
